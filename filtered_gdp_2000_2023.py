@@ -2,7 +2,7 @@ import pandas as pd
 
 
 # FILE
-file_path = 'API_NY.GDP.PCAP.KD_DS2_en_csv_v2_320674.csv'
+file_path = 'Economy.csv'
 
 # Correct region names we want
 target_regions = {

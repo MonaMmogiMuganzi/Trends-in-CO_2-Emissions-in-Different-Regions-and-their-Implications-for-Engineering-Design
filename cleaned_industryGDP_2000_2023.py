@@ -2,7 +2,7 @@ import pandas as pd
 
 
 # FILE
-file_path = 'API_NV.IND.TOTL.ZS_DS2_en_csv_v2_320759.csv'
+file_path = 'Industry.csv'
 
 # Correct region names we want
 target_regions = {
